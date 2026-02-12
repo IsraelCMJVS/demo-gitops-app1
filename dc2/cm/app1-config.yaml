@@ -3,5 +3,5 @@ kind: ConfigMap
 metadata:
   name: app1-config
 data:
-  LOG_LEVEL: "DEBUG"
-  FEATURE_FLAG_X: "false"
+  LOG_LEVEL: "INFO"
+  FEATURE_FLAG_X: "true"
