@@ -3,7 +3,7 @@ kind: Route
 metadata:
   name: app1
 spec:
-  host: app1.drp.example.com
+  host: app1.prod.example.com
   to:
     kind: Service
     name: app1
