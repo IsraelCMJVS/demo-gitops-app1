@@ -1,0 +1,6 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: drp-only
+data:
+  NOTE: "This exists only in DRP and should NOT be auto-deleted or copied."
